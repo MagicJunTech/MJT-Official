@@ -61,7 +61,7 @@ export const themeConfig: DefaultTheme.Config = {
 
     // 社交链接
     socialLinks: [
-        { icon: "github", link: "https://github.com/DnyyfbStudio" },
+        { icon: "github", link: "https://github.com/MagicJunTech" },
     ],
 };
 

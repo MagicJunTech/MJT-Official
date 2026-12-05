@@ -34,14 +34,10 @@ features:
   - icon: 📦
     title: 服务器状态监控
     details: 幻菌科技全部服务器状态一览
-    link: https://status.magicjun.cn/
+    link: https://stats.uptimerobot.com/BQLnrFVjpw
   - icon: 🔩
     title: 智舟生态体系文档
     details: 幻菌科技智舟生态体系技术文档
     link: https://wiki.magicjun.cn/
-  - icon: <img src="https://cdn.magicjun.cn:32323/MJT/baidu.ico">
-    title: 百毒
-    details: 百毒亿下，你就懵圈()
-    link: https://baidu.magicjun.cn/
 
 ---
